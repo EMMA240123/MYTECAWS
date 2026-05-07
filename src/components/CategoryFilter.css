@@ -1,0 +1,29 @@
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.filter-container button {
+    background: #1e293b;
+    border: 1px solid #334155;
+    color: #94a3b8;
+    padding: 8px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-container button:hover {
+    border-color: #00d4ff;
+    color: #fff;
+}
+
+.filter-container button.active {
+    background: #00d4ff;
+    color: #0f172a;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+}
